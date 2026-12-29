@@ -7,7 +7,6 @@ A self-updating list of best paper and distinguished paper awards from the top c
 - **Links to the papers.** Nearly every title links to the conference page, arXiv, or the official DOI, so you can go straight to the paper.
 - **Four top conferences in one place.** Winners are grouped by conference and year, from 2012 onwards.
 - **Shows who and where.** Every paper lists its authors, with their affiliations where the conference gives them.
-- **More than best papers.** Test of Time and Distinguished Artifact awards are included for some years, in their own tables.
 - **Taken from official sources.** Recent winners come from the conferences' own award pages, not from memory or social media.
 
 Found a mistake or a missing paper? Please open an issue.
@@ -40,11 +39,6 @@ This repo is inspired by [best-papers-in-computer-security](https://github.com/p
 | 2015 | [**A Messy State of the Union: Taming the Composite State Machines of TLS**](https://doi.org/10.1109/sp.2015.39)<br>Benjamin Beurdouche (INRIA), Karthikeyan Bhargavan (INRIA), Antoine Delignat-Lavaud (INRIA), Cédric Fournet (Microsoft Research), Markulf Kohlweiss (Microsoft Research), Alfredo Pironti (INRIA), Pierre-Yves Strub (IMDEA), Jean Karim Zinzindohoue (INRIA)<br>[**Riposte: An Anonymous Messaging System Handling Millions of Users**](https://doi.org/10.1109/sp.2015.27)<br>Henry Corrigan-Gibbs (Stanford University), Dan Boneh (Stanford University), David Mazières (Stanford University) |
 | 2014 | [**Secure Multiparty Computations on Bitcoin**](https://doi.org/10.1109/sp.2014.35)<br>Marcin Andrychowicz (University of Warsaw), Stefan Dziembowski (University of Warsaw and Sapienza University of Rome), Daniel Malinowski (University of Warsaw), Łukasz Mazurek (University of Warsaw) |
 | 2013 | [**Pinocchio: Nearly Practical Verifiable Computation**](https://doi.org/10.1109/sp.2013.47)<br>Bryan Parno, Craig Gentry, Jon Howell, Mariana Raykova |
-
-### Test of Time Awards
-| Year | Paper |
-| :-:  |  :-   |
-| 2025 | [**Towards Making Systems Forget with Machine Unlearning**](https://doi.org/10.1109/sp.2015.35)<br>Yinzhi Cao, Junfeng Yang<br>[**CHERI: A Hybrid Capability-System Architecture for Scalable Software Compartmentalization**](https://doi.org/10.1109/sp.2015.9)<br>Robert N. M. Watson, Jonathan Woodruff, Peter G. Neumann, Simon W. Moore, Jonathan Anderson, David Chisnall, Nirav Dave, Brooks Davis, Khilan Gudka, Ben Laurie, Steven J. Murdoch, Robert Norton, Michael Roe, Stacey Son, Munraj Vadera |
 
 <a id="acm-ccs"></a>
 ## ACM CCS
