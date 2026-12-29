@@ -60,11 +60,6 @@ This repo is inspired by [best-papers-in-computer-security](https://github.com/p
 | 2014 | [**Private-by-Design Advertising Meets the Real World**](https://doi.org/10.1145/2660267.2660305)<br>Alexey Reznichenko, Paul Francis<br>[**Code Reuse Attacks in PHP: Automated POP Chain Generation**](https://doi.org/10.1145/2660267.2660363)<br>Johannes Dahse, Nikolai Krein, Thorsten Holz<br>[**Multi-ciphersuite security of the Secure Shell (SSH) protocol**](https://doi.org/10.1145/2660267.2660286)<br>Florian Bergsma, Benjamin Dowling, Florian Kohlar, Jörg Schwenk, Douglas Stebila |
 | 2013 | [**FANCI: Identification of Stealthy Malicious Logic Using Boolean Functional Analysis**](https://doi.org/10.1145/2508859.2516654)<br>Adam Waksman, Matthew Suozzo<br>[**Path ORAM: An Extremely Simple Oblivious RAM Protocol**](https://doi.org/10.1145/2508859.2516660)<br>Emil Stefanov, Christopher Fletcher, Ling Ren, Xiangyao Yu<br>[**Security Analysis of Integrated Circuit Camouflaging**](https://doi.org/10.1145/2508859.2516656)<br>eyavijayan Rajendran, Michael Sam |
 
-### Distinguished Artifact Awards
-| Year | Paper |
-| :-:  |  :-   |
-| 2025 | [**On the Security of SSH Client Signatures**](https://arxiv.org/abs/2509.09331)<br>Fabian Bäumer, Marcus Brinkmann, Maximilian Radoy, Jörg Schwenk, Juraj Somorovsky |
-
 <a id="usenix-security"></a>
 ## USENIX Security
 ### Best Paper Awards
