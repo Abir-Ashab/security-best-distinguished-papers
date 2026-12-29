@@ -9,7 +9,34 @@ A self-updating list of best paper and distinguished paper awards from the top c
 - **Shows who and where.** Every paper lists its authors, with their affiliations where the conference gives them.
 - **Taken from official sources.** Recent winners come from the conferences' own award pages, not from memory or social media.
 
-Found a mistake or a missing paper? Please open an issue.
+### Contributing
+Missing papers, missing links, and corrections are welcome.
+
+**What fits:** papers that won a Best Paper or Distinguished Paper award at a computer security conference. Test of Time, artifact, and poster awards, honorable mentions, and nominations are not listed.
+
+**The easy way: [open an issue](https://github.com/Abir-Ashab/security-best-distinguished-papers/issues/new)** with these details:
+
+```
+Conference and year:
+Award:
+Paper title:
+Authors (and affiliations, if known):
+Paper link:
+Official page that announces the award:
+```
+
+**Or send a pull request:**
+1. Fork this repo and edit `README.md`.
+2. Find the conference and year, and add the paper at the end of that row, in this format:
+   ```
+   <br>[**Paper Title**](https://link-to-paper)<br>First Author (Affiliation), Second Author (Affiliation)
+   ```
+3. Name the pull request after the change, such as "Add Paper Title (ACM CCS 2026)".
+4. In the description, link to the official page that announces the award. Changes without a source cannot be accepted.
+
+Please check that the paper is not already listed, and prefer a link that is free to read.
+
+**What happens next:** the tables are generated from a separate data file, so pull requests are not merged directly. Once checked, your change is added to that data, appears here shortly after, and your pull request is closed with a note.
 
 ### Credits
 This repo is inspired by [best-papers-in-computer-security](https://github.com/prncoprs/best-papers-in-computer-security) by [prncoprs](https://github.com/prncoprs) and its contributors, who collected most of the 2012–2024 papers listed here. That project was in turn inspired by [Awesome Best Papers](https://github.com/familyld/Awesome-Best-Papers).
