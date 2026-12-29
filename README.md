@@ -26,7 +26,7 @@ Official page that announces the award:
 ```
 
 **Or send a pull request:**
-1. Fork this repo and edit `README.md`.
+1. Fork [this repo](https://github.com/Abir-Ashab/security-best-distinguished-papers) and edit `README.md`.
 2. Find the conference and year, and add the paper at the end of that row, in this format:
    ```
    <br>[**Paper Title**](https://link-to-paper)<br>First Author (Affiliation), Second Author (Affiliation)
