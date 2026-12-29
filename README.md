@@ -1,4 +1,4 @@
-# Security Best Papers: Best and Distinguished Paper Awards from IEEE S&P, ACM CCS, USENIX Security and NDSS
+# Security Best and Distinguished Papers
 
 A self-updating list of best paper and distinguished paper awards from the top computer security conferences: [IEEE S&P](#ieee-sp), [ACM CCS](#acm-ccs), [USENIX Security](#usenix-security), and [NDSS](#ndss), with links to the papers.
 
